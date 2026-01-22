@@ -1,0 +1,26 @@
+# 虚拟环境（Python）
+myvenv/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 日志和数据库文件
+logs/
+*.log
+*.db
+*.sqlite3
+
+# 大文件（数据集、模型权重）
+*.pth
+*.h5
+data/
+
+# 其他常见冗余文件（可选，建议加上）
+.DS_Store       # Mac 系统隐藏文件
+.env            # 环境变量文件
+.idea/          # PyCharm 配置文件
+.vscode/        # VSCode 配置文件
